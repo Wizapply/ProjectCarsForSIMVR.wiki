@@ -279,3 +279,14 @@ http://www.zlib.net
     }
 }
 ```
+
+mLocalAcceleration
+x:
+y:Heave
+z:
+
+mOrientation
+x:Pitch
+y:Yow
+z:
+
