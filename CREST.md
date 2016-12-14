@@ -1,3 +1,6 @@
+バイナリだけで良いのなら以下から取得できる
+https://cars-rest-api.com/
+
 http://forum.projectcarsgame.com/showthread.php?30903-HowTo-Shared-Memory-(API)-App  
 でリンクが張られている  
 https://github.com/NLxAROSA/CREST  
@@ -280,13 +283,4 @@ http://www.zlib.net
 }
 ```
 
-mLocalAcceleration
-x:
-y:Heave
-z:
-
-mOrientation
-x:Pitch
-y:Yow
-z:
-
+mLocalAccelerationとmOrientationがSIMVRで使えそうなパラメータ
