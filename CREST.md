@@ -4,7 +4,7 @@ https://cars-rest-api.com/
 http://forum.projectcarsgame.com/showthread.php?30903-HowTo-Shared-Memory-(API)-App  
 でリンクが張られている  
 https://github.com/NLxAROSA/CREST  
-C++のシェアードメモリサンプル  
+Project CarsのC++のシェアードメモリサンプルとして利用できるローカルweb APIサーバ  
 masterでは値の取得ができなかったが、1.0ブランチからなら取得できた。  
 
 そのままではビルドできないので  
