@@ -1,19 +1,22 @@
-バイナリだけで良いのなら以下から取得できる
-https://cars-rest-api.com/
+# 概要
+[Project Carsのフォーラム](http://forum.projectcarsgame.com/showthread.php?30903-HowTo-Shared-Memory-(API)-App)
+で紹介されている[CREST](https://github.com/NLxAROSA/CREST)はProject Carsのデータ取得用のローカルweb APIサーバである。
 
-http://forum.projectcarsgame.com/showthread.php?30903-HowTo-Shared-Memory-(API)-App  
-でリンクが張られている  
-https://github.com/NLxAROSA/CREST  
-Project CarsのC++のシェアードメモリサンプルとして利用できるローカルweb APIサーバ  
-masterでは値の取得ができなかったが、1.0ブランチからなら取得できた。  
+# 入手
+バイナリだけで良いのなら[公式](https://cars-rest-api.com/)から取得できる
 
-そのままではビルドできないので  
-http://www.zlib.net  
+# ビルド
+[github](https://github.com/NLxAROSA/CREST)からソースを入手できる。  
+masterをビルドしても値の取得ができなかったが、1.0ブランチからなら取得できた。なので以下は1.0ブランチでのビルド方法を記載する。  
+
+そのままではビルドできないので[zlib公式](http://www.zlib.net)
 からコンパイル済みのlibを取得する。  
 
 1.0ブランチでは
 プラットフォームツールセットがVS2013になっているのでVS2015にする。  
-パスが通っていないのでincludeとlibへのパスを通す  
+パスが通っていないのでincludeとlibへのパスを通す。  
+
+# 実行結果
 
 実行すると以下のような結果が得られる。  
 https://cars-rest-api.com/files/json.txt
