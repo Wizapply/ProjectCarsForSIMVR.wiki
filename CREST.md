@@ -18,5 +18,5 @@ masterをビルドしても値の取得ができなかったが、1.0ブラン�
 
 # 実行結果
 
-実行すると以下のような結果が得られる。  
-https://cars-rest-api.com/files/json.txt
+実行すると[この](https://cars-rest-api.com/files/json.txt)ような結果が得られる。  
+
